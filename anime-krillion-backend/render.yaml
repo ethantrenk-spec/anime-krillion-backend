@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: anime-krillion-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AUTO_IMPORT_PAGES
+        value: "20"

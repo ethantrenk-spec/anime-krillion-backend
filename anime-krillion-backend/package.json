@@ -1,0 +1,17 @@
+{
+  "name": "anime-krillion-backend",
+  "version": "1.0.0",
+  "description": "Hybrid external anime trivia database and scoring API powered by AniList + SQLite for Anime Krillion 1v1.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "import": "node import-anilist.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2"
+  }
+}
